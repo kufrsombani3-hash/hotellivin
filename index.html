@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة الرئيسية - Happy Dog Hong Kong</title>
+    <!-- ربط ملفات CSS و JavaScript -->
+    <link rel="stylesheet" href="style.css">
+     <meta name="keywords" content= "كلب،فندق،امان،صحةعناية">
+    <meta name="author"contact="Natale Obeidat">
+
+</head>
+<body>
+    <!-- ١. الهيدر -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <!-- شعار عاليمين -->
+                <img src="logo.png" alt="شعار الموقع" class="logo-img">
+            </div>
+           <button class="button-fancy" onclick="showWelcome()">
+مرحبا
+</button>
+ 
+            <div class="zoom-controls">
+        <button onclick="zoomIn()">A+</button>
+        <button onclick="zoomOut()">A-</button>
+        <button onclick="resetZoom()">A</button>
+        </div>
+        <button id="topBtn">⬆</button>
+            <!-- القائمة الأفقية -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                    <li><a href="Booking.html">احجز الان </a></li>
+                    <li><a href="gallrey.html">المعرض</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ٢. قسم البطل (Hero Section) -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <!-- الجملة الكبيرة -->
+                    <h1 class="hero-title">حيث يشعر كلبك بالأمان والحب في هونغ كونغ</h1>
+                    
+                    <!-- زر كبير -->
+                    <a href="services.html" class="btn btn-large">اكتشف خدماتنا</a>
+                </div>
+                
+                <!-- صورتين لكلب سعيد -->
+                <div class="hero-images">
+                    <div class="hero-image-wrapper">
+                        <img src="ph6.jpg" alt="كلب سعيد في هونغ كونغ" class="hero-image">
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <img src="ph13.jpg" alt="كلب سعيد في هونغ كونغ" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ٣. قسم الخدمات السريعة (٤ مربعات) -->
+        <section class="quick-services">
+            <div class="container">
+                <h2 class="section-title">خدماتنا السريعة في هونغ كونغ</h2>
+                
+                <div class="services-grid">
+                    <!-- مربع ١: إقامة فندقية -->
+                    <div class="service-card">
+                        <div class="service-icon">🏨</div>
+                        <h3 class="service-title">إقامة فندقية</h3>
+                        <p class="service-description">غرف فاخرة في جزيرة هونغ كونغ مع إطلالة على الميناء</p>
+                    </div>
+                    
+                    <!-- مربع ٢: تمشية يومية -->
+                    <div class="service-card">
+                        <div class="service-icon">🚶</div>
+                        <h3 class="service-title">تمشية يومية</h3>
+                        <p class="service-description">نزهات في حديقة فيكتوريا ومنتزه هونغ كونغ</p>
+                    </div>
+                    
+                    <!-- مربع ٣: رعاية بيطرية 24 ساعة -->
+                    <div class="service-card">
+                        <div class="service-icon">🏥</div>
+                        <h3 class="service-title">رعاية بيطرية 24/7</h3>
+                        <p class="service-description">فريق بيطري من مستشفى هونغ كونغ البيطري</p>
+                    </div>
+                    
+                    <!-- مربع ٤: خدمة توصيل -->
+                    <div class="service-card">
+                        <div class="service-icon">🚚</div>
+                        <h3 class="service-title">خدمة توصيل</h3>
+                        <p class="service-description">توصيل مجاني لكل مناطق هونغ كونغ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ٤. قسم البطاقات (٣ بطاقات) -->
+        <section class="packages-preview">
+            <div class="container">
+                <h2 class="section-title">باقاتنا المميزة</h2>
+                
+                <div class="packages-grid">
+                    <!-- بطاقة ١: مميزة -->
+                    <div class="package-card">
+                        <h3 class="package-title">Premium Package</h3>
+                        <div class="package-price">150 HKD/يوم</div>
+                        <ul class="package-features">
+                            <li>جناح فاخر في سنترال</li>
+                            <li>٣ وجبات متوازنة</li>
+                            <li>تمشية في منتزه هونغ كونغ</li>
+                            <li>جلسات تدريب يومية</li>
+                        </ul>
+                        <a href="Booking.html" class="btn btn-secondary">اختر الباقة</a>
+                    </div>
+                    
+                    <!-- بطاقة ٢: كلاسيكية -->
+                    <div class="package-card popular">
+                        <div class="popular-badge">الأكثر طلباً</div>
+                        <h3 class="package-title">Classic Package</h3>
+                        <div class="package-price">100 HKD/يوم</div>
+                        <ul class="package-features">
+                            <li>إقامة في كولون</li>
+                            <li>وجبتين متوازنتين</li>
+                            <li>تمشية في حديقة كولون</li>
+                            <li>متابعة بيطرية</li>
+                        </ul>
+                        <a href="Booking.html" class="btn btn-primary">اختر الباقة</a>
+                    </div>
+                    
+                    <!-- بطاقة ٣: يومية -->
+                    <div class="package-card">
+                        <h3 class="package-title">Daily Package</h3>
+                        <div class="package-price">70 HKD/يوم</div>
+                        <ul class="package-features">
+                            <li>رعاية نهارية في كوزوي باي</li>
+                            <li>وجبة واحدة</li>
+                            <li>تمشية في حديقة فيكتوريا</li>
+                            <li>أنشطة ترفيهية</li>
+                        </ul>
+                        <a href="Booking.html" class="btn btn-secondary">اختر الباقة</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ٥. قسم آراء العملاء (٥ آراء) -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">ماذا يقول عملاؤنا في هونغ كونغ</h2>
+                
+                <div class="testimonials-grid">
+                    <!-- رأي ١ -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Best dog hotel in Hong Kong! My dog loves the walks in Victoria Park."</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Michael Wong</span>
+                            <span class="author-location">Central</span>
+                        </div>
+                    </div>
+                    
+                    <!-- رأي ٢ -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Excellent 24/7 vet care. Very professional staff in Kowloon branch."</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Sarah Chen</span>
+                            <span class="author-location">Tsim Sha Tsui</span>
+                        </div>
+                    </div>
+                    
+                    <!-- رأي ٣ -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"My puppy enjoyed the day care at Causeway Bay. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">David Li</span>
+                            <span class="author-location">Causeway Bay</span>
+                        </div>
+                    </div>
+                    
+                    <!-- رأي ٤ -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Great service and convenient location in Hong Kong Island."</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Jennifer Yeung</span>
+                            <span class="author-location">Admiralty</span>
+                        </div>
+                    </div>
+                    
+                    <!-- رأي ٥ -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"The best decision for my dog in Hong Kong. Professional and caring."</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Thomas Ng</span>
+                            <span class="author-location">Repulse Bay</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <script>
+let currentSize = 100;
+
+function zoomIn(){
+  if(currentSize < 130){
+    currentSize += 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function zoomOut(){
+  if(currentSize > 80){
+    currentSize -= 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function resetZoom(){
+  currentSize = 100;
+  document.documentElement.style.fontSize = "100%";
+}
+
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll = function(){
+if(document.documentElement.scrollTop > 200){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+}
+
+topBtn.onclick = function(){
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function showWelcome(){
+alert("أهلاً بك في موقعي ❤️");
+}
+</script>
+</body>
+</html>

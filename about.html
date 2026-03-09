@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن - Happy Dog Hong Kong</title>
+    <!-- ربط ملفات CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الهيدر (نفس الصفحة الرئيسية) -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="logo.png" alt="شعار الموقع" class="logo-img">
+            </div>
+               <div class="zoom-controls">
+        <button onclick="zoomIn()">A+</button>
+        <button onclick="zoomOut()">A-</button>
+        <button onclick="resetZoom()">A</button>
+        </div>
+        <button id="topBtn">⬆</button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html" class="active">من نحن</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html"> اتصل بنا  </a></li>
+                    <li><a href="Booking.html"> احجز الان </a></li>
+                    <li><a href="gallrey.html">المعرض</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+    </header>
+
+    <main>
+        <!-- عنوان كبير: من نحن؟ -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">من نحن؟</h1>
+            </div>
+        </section>
+
+        <!-- قسم رسالتنا -->
+        <section class="mission-section">
+            <div class="container">
+                <div class="mission-content">
+                    <h2 class="section-title">رسالتنا</h2>
+                    <p class="mission-text">
+                        في Living Home، نؤمن أن كل كلب يستحق الحب والاهتمام الذي يشعر به في منزله. 
+                        رسالتنا هي توفير بيئة آمنة ومريحة لكلبك في مدينة هونغ كونغ الصاخبة، 
+                        مع أعلى معايير الرعاية والاهتمام على مدار الساعة.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- صور المرافق (صور جنب بعض) -->
+        <section class="facilities-section">
+            <div class="container">
+                <h2 class="section-title">مرافقنا</h2>
+                <div class="facilities-grid">
+                    <div class="facility-item">
+                        <img src="ph5.jpg" alt="منطقة اللعب" class="facility-img">
+                        <p class="facility-caption">منطقة اللعب </p>
+                    </div>
+                    <div class="facility-item">
+                        <img src="ph8.jpg" alt="غرف الإقامة" class="facility-img">
+                        <p class="facility-caption">غرف إقامة فاخرة</p>
+                    </div>
+                    <div class="facility-item">
+                        <img src="ph14.jpg" alt="منتزه التمشية" class="facility-img">
+                        <p class="facility-caption">منتزه فيكتوريا للتمشية</p>
+                    </div>
+                    <div class="facility-item">
+                        <img src="ph3.jpg" alt="العيادة البيطرية" class="facility-img">
+                        <p class="facility-caption">العيادة البيطرية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- فقرة عن الاهتمام بالحيوانات -->
+        <section class="care-section">
+            <div class="container">
+                <div class="care-content">
+                    <h2 class="section-title">اهتمامنا بالحيوانات</h2>
+                    <div class="care-text">
+                        <p>
+                            في هونغ كونغ، حيث الحياة سريعة والمباني شاهقة، نتفهم تحديات تربية الكلاب. 
+                            لهذا أنشأنا ملاذاً آمناً لكلبك يشعر فيه وكأنه في بيته.
+                        </p>
+                        <p>
+                            فريقنا من المتخصصين في رعاية الحيوانات يقدم:
+                        </p>
+                        <ul class="care-list">
+                            <li>رعاية فردية مخصصة لكل كلب حسب شخصيته واحتياجاته</li>
+                            <li>أنشطة ترفيهية وتدريبية يومية لتحفيز الذهن والجسم</li>
+                            <li>نظام غذائي متوازن تحت إشراف أخصائي تغذية</li>
+                            <li>متابعة صحية مستمرة مع أفضل الأطباء البيطريين في هونغ كونغ</li>
+                        </ul>
+                        <p>
+                            لأن كلبك ليس مجرد حيوان أليف، إنه فرد من العائلة يستحق الأفضل.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- إحصائيات سريعة (اختياري) -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">+٥٠٠</div>
+                        <div class="stat-label">كلب سعيد</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">+١٠</div>
+                        <div class="stat-label">سنوات خبرة</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">٢٤/٧</div>
+                        <div class="stat-label">رعاية بيطرية</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">٤</div>
+                        <div class="stat-label">فروع في هونغ كونغ</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+let currentSize = 100;
+
+function zoomIn(){
+  if(currentSize < 130){
+    currentSize += 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function zoomOut(){
+  if(currentSize > 80){
+    currentSize -= 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function resetZoom(){
+  currentSize = 100;
+  document.documentElement.style.fontSize = "100%";
+}
+
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll = function(){
+if(document.documentElement.scrollTop > 200){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+}
+
+topBtn.onclick = function(){
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+</script>
+</body>
+</html>

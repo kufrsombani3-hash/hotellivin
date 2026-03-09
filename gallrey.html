@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعرض - Happy Dog Hong Kong</title>
+    <!-- ربط ملف CSS الرئيسي (نفس باقي الموقع) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الهيدر (نسخ من الصفحات الأخرى) -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="logo.png" alt="شعار الموقع" class="logo-img">
+            </div>
+               <div class="zoom-controls">
+        <button onclick="zoomIn()">A+</button>
+        <button onclick="zoomOut()">A-</button>
+        <button onclick="resetZoom()">A</button>
+        </div>
+<button id="topBtn">⬆</button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                    <li><a href="Booking.html">احجز الان</a></li>
+                    <li><a href="gallrey.html" class="active">المعرض</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <!-- عنوان الصفحة -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">معرض الصور</h1>
+                <p class="page-subtitle">لحظات سعيدة لكلابنا في هونغ كونغ</p>
+            </div>
+        </section>
+
+        <!-- قسم المعرض (GALLERY SECTION) -->
+        <section class="gallery-section">
+            <div class="container">
+               <div class="slide"><img src="ph1.jpg" alt="صورة1"></div>
+               <div class="slide"><img src="ph2.jpg" alt="صورة1"></div>
+               <div class="slide"><img src="ph12.jpg" alt="صورة1"></div>
+               <div class="slide"><img src="ph11.jpg" alt="صورة1"></div>
+               <div class="slide"><img src="ph13.jpg" alt="صورة1"></div>
+               <div class="slide"><img src="ph15.jpg" alt="صورة1"></div>
+               <div class="slide"><img src="ph14.jpg" alt="صورة1"></div>
+               <div class="slide"><img src="ph10.jpg" alt="صورة1"></div>
+               
+
+
+
+
+                    <!-- أزرار التحكم -->
+                    <button class="slider-btn prev" id="prevBtn">❮</button>
+                    <button class="slider-btn next" id="nextBtn">❯</button>
+
+                    <!-- النقاط (الدوتس) -->
+                    <div class="dots-container" id="dotsContainer"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر (نسخ من الصفحات الأخرى) -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h3 class="footer-title">اتصل بنا</h3>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <span class="contact-text">15-19 Wellington Street, Central, Hong Kong</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <span class="contact-text">+852 2345 6789</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <span class="contact-text">info@happydoghk.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="footer-title">روابط سريعة</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="gallery.html">المعرض</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="footer-title">تابعنا</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Facebook</a>
+                </div>
+                <p class="copyright">© ٢٠٢٦ Living Home، Hotel Hong Kong</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ربط ملف الجافاسكريبت -->
+    <script src="script.js"></script>
+    <script>
+let currentSize = 100;
+
+function zoomIn(){
+  if(currentSize < 130){
+    currentSize += 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function zoomOut(){
+  if(currentSize > 80){
+    currentSize -= 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function resetZoom(){
+  currentSize = 100;
+  document.documentElement.style.fontSize = "100%";
+}
+
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll = function(){
+if(document.documentElement.scrollTop > 200){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+}
+
+topBtn.onclick = function(){
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+</script>
+</body>
+</html>
+

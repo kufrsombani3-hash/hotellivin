@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الباقات - Happy Dog Hong Kong</title>
+    <!-- ربط ملفات CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="logo.png" alt="شعار الموقع" class="logo-img">
+            </div>
+               <div class="zoom-controls">
+        <button onclick="zoomIn()">A+</button>
+        <button onclick="zoomOut()">A-</button>
+        <button onclick="resetZoom()">A</button>
+        </div>
+        <button id="topBtn">⬆</button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html" class="active">الباقات</a></li>
+                    <li><a href="contact.html">اتصل بنا </a></li>
+                    <li><a href="Booking.html">احجز الان </a></li>
+                    <li><a href="gallrey.html">المعرض</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+    </header>
+
+    <main>
+        <!-- عنوان كبير: باقاتنا -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">باقاتنا المميزة</h1>
+                <p class="page-subtitle">اختر الباقة المناسبة لكلبك في هونغ كونغ</p>
+            </div>
+        </section>
+
+        <!-- قسم الباقات (٣ بطاقات جنب بعض) -->
+        <section class="packages-page">
+            <div class="container">
+                <div class="packages-grid-page">
+                    
+                    <!-- الباقة المميزة - برتقالي فاتح -->
+                    <div class="package-card-page premium-package">
+                        <h2 class="package-name">الباقة المميزة</h2>
+                        <div class="package-price-page">250 HKD/يوم</div>
+                        
+                        <ul class="package-details-list">
+                            <li>
+                                <span class="detail-icon">🚶</span>
+                                <span class="detail-text">المشي أربعة مرات / ممارسة أربعة أنشطة يومياً</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">🌿</span>
+                                <span class="detail-text">مساحة عشب خاصة</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">📸</span>
+                                <span class="detail-text">تحديثات / صور يومية</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">🦴</span>
+                                <span class="detail-text">مكافآت (على النحو المتفق عليه مع صاحب الحيوان الأليف)</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="Booking.html" class="btn btn-primary">احجز الباقة</a>
+                    </div>
+                    
+                    <!-- الباقة الكلاسيكية - وردي فاتح -->
+                    <div class="package-card-page classic-package">
+                        <div class="popular-badge-page">الأكثر طلباً</div>
+                        <h2 class="package-name">الباقة الكلاسيكية</h2>
+                        <div class="package-price-page">180 HKD/يوم</div>
+                        
+                        <ul class="package-details-list">
+                            <li>
+                                <span class="detail-icon">🚶</span>
+                                <span class="detail-text">المشي ثلاثة مرات / ممارسة ثلاثة أنشطة يومياً</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">🏠</span>
+                                <span class="detail-text">حظيرة لعب داخلية</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">🛋️</span>
+                                <span class="detail-text">منطقة للاسترخاء</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">✂️</span>
+                                <span class="detail-text">جلسة حلاقة وتنظيم</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="Booking.html" class="btn btn-primary">احجز الباقة</a>
+                    </div>
+                    
+                    <!-- باقة اليوم الواحد - بيج غامق -->
+                    <div class="package-card-page daily-package">
+                        <h2 class="package-name">باقة اليوم الواحد</h2>
+                        <div class="package-price-page">120 HKD/يوم</div>
+                        
+                        <ul class="package-details-list">
+                            <li>
+                                <span class="detail-icon">🚶</span>
+                                <span class="detail-text">المشي مرتين يومياً</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">🏞️</span>
+                                <span class="detail-text">منطقة لعبة خارجية</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">🏃</span>
+                                <span class="detail-text">مسار الرشاقة</span>
+                            </li>
+                            <li>
+                                <span class="detail-icon">⏳</span>
+                                <span class="detail-text">حفر حفرة في الرمل</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="Booking.html" class="btn btn-primary">احجز الباقة</a>
+                    </div>
+                </div>
+                
+                <!-- ملاحظة الباقات المخصصة -->
+                <div class="custom-packages-note">
+                    <div class="note-content">
+                        <span class="note-icon">📞</span>
+                        <p>
+                            تتوفر حزم مخصصة للإقامات الطويلة أو للكلاب ذات المتطلبات الإضافية. 
+                            يجب على العملاء الاتصال بالشركة لترتيب أي حزم مخصصة.
+                        </p>
+                        <a href="contact.html" class="btn btn-secondary">اتصل بنا</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <script>
+let currentSize = 100;
+
+function zoomIn(){
+  if(currentSize < 130){
+    currentSize += 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function zoomOut(){
+  if(currentSize > 80){
+    currentSize -= 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function resetZoom(){
+  currentSize = 100;
+  document.documentElement.style.fontSize = "100%";
+}
+
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll = function(){
+if(document.documentElement.scrollTop > 200){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+}
+
+topBtn.onclick = function(){
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+</script>
+</body>
+</html>

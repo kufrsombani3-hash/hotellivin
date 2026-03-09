@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات - Happy Dog Hong Kong</title>
+    <!-- ربط ملفات CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="logo.png" alt="شعار الموقع" class="logo-img">
+            </div>
+               <div class="zoom-controls">
+        <button onclick="zoomIn()">A+</button>
+        <button onclick="zoomOut()">A-</button>
+        <button onclick="resetZoom()">A</button>
+        </div>
+        <button id="topBtn">⬆</button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html" class="active">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                    <li><a href="Booking.html">احجز الان </a></li>
+                    <li><a href="gallrey.html">المعرض</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+    </header>
+
+    <main>
+        <!-- عنوان كبير: خدماتنا -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">خدماتنا</h1>
+                <p class="page-subtitle">كل ما يحتاجه كلبك في مكان واحد في هونغ كونغ</p>
+            </div>
+        </section>
+
+        <!-- قسم الإقامة الفندقية (صورة يسار - شرح يمين) -->
+        <section class="service-section">
+            <div class="container">
+                <div class="service-row">
+                    <div class="service-image">
+                        <img src="ph12.jpg" alt="إقامة فندقية للكلاب" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-large">🏨</div>
+                        <h2 class="service-title-large">الإقامة الفندقية</h2>
+                        <p class="service-description-large">
+                            نوفر لكلبك غرف فاخرة ومريحة في قلب هونغ كونغ. غرف مجهزة بتكييف وتدفئة، 
+                            أسرة مريحة، وألعاب تفاعلية. رعاية على مدار الساعة مع طاقم متخصص.
+                        </p>
+                        <ul class="service-features">
+                            <li>غرف خاصة مع نوافذ تطل على المدينة</li>
+                            <li>غرف VIP مع إطلالة على ميناء فيكتوريا</li>
+                            <li>تنظيف وتعقيم يومي للغرف</li>
+                            <li>متابعة حرارية للغرف على مدار اليوم</li>
+                        </ul>
+                        <a href="Booking.html" class="btn btn-primary">احجز الإقامة</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأنشطة والتمشية (صورة يمين - شرح يسار) -->
+        <section class="service-section alt-bg">
+            <div class="container">
+                <div class="service-row reverse">
+                    <div class="service-image">
+                        <img src="ph14.jpg" alt="تمشية الكلاب في هونغ كونغ" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-large">🚶</div>
+                        <h2 class="service-title-large">الأنشطة والتمشية</h2>
+                        <p class="service-description-large">
+                            نزهات يومية في أجمل أماكن هونغ كونغ. نوفر لكلبك التمارين واللعب 
+                            الذي يحتاجه في بيئة آمنة وممتعة.
+                        </p>
+                        <ul class="service-features">
+                            <li>تمشية في حديقة فيكتوريا (Victoria Park)</li>
+                            <li>نزهات في منتزه هونغ كونغ (Hong Kong Park)</li>
+                            <li>أنشطة جماعية مع كلاب أخرى</li>
+                            <li>ألعاب تفاعلية وتدريب خفيف</li>
+                        </ul>
+                        <a href="Booking.html" class="btn btn-primary">احجز التمشية</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التوصيل -->
+        <section class="service-section">
+            <div class="container">
+                <div class="service-row">
+                    <div class="service-image">
+                        <img src="ph2.jpg" alt="خدمة توصيل الكلاب في هونغ كونغ" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-large">🚚</div>
+                        <h2 class="service-title-large">خدمة التوصيل</h2>
+                        <p class="service-description-large">
+                            نوفر خدمة التوصيل الآمن لكلبك من وإلى منزله في جميع مناطق هونغ كونغ.
+                        </p>
+                        <div class="delivery-features">
+                            <div class="delivery-item">
+                                <span class="delivery-icon">📍</span>
+                                <div>
+                                    <h4>توصيل من وإلى</h4>
+                                    <p>نغطي جميع مناطق هونغ كونغ: سنترال، كوزوي باي، تسيم شا تسوي، كولون، وجزيرة هونغ كونغ</p>
+                                </div>
+                            </div>
+                            <div class="delivery-item">
+                                <span class="delivery-icon">🚐</span>
+                                <div>
+                                    <h4>سيارات آمنة</h4>
+                                    <p>سيارات مجهزة خصيصاً لنقل الحيوانات، مكيفة، مع أقفاص آمنة ومثبتة</p>
+                                </div>
+                            </div>
+                            <div class="delivery-item">
+                                <span class="delivery-icon">⏱️</span>
+                                <div>
+                                    <h4>خدمة 24/7</h4>
+                                    <p>توصيل على مدار الساعة، احجز مسبقاً ب ٣ ساعات</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="Booking.html" class="btn btn-primary">احجز التوصيل</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الرعاية البيطرية -->
+        <section class="service-section alt-bg">
+            <div class="container">
+                <div class="service-row reverse">
+                    <div class="service-image">
+                        <img src="ph4.jpg" alt="رعاية بيطرية في هونغ كونغ" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-large">🏥</div>
+                        <h2 class="service-title-large">الرعاية البيطرية</h2>
+                        <p class="service-description-large">
+                            فريق بيطري متخصص من مستشفى هونغ كونغ البيطري، متاح 24 ساعة لراحة بالك.
+                        </p>
+                        <ul class="service-features">
+                            <li>فحص دوري مجاني للنزلاء</li>
+                            <li>طوارئ 24 ساعة</li>
+                            <li>استشارات تغذية</li>
+                            <li>تطعيمات وعلاجات</li>
+                            <li>تعاون مع مستشفى هونغ كونغ البيطري</li>
+                        </ul>
+                        <a href="Booking.html" class="btn btn-primary">استشر الطبيب</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- خريطة لموقع في هونغ كونغ -->
+        <section class="map-section">
+            <div class="container">
+                <h2 class="section-title">موقعنا في هونغ كونغ</h2>
+                <p class="map-subtitle">١٥-١٩ ويلينغتون ستريت، سنترال - هونغ كونغ</p>
+                <div class="map-container">
+                    <!-- خريطة Google Maps Embed (مثال) -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.837277265125!2d114.15625931537112!3d22.28192628533359!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3404006385e5d2b1%3A0x5f4c6b5b5c5b5c5b!2sCentral%2C%20Hong%20Kong!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+let currentSize = 100;
+
+function zoomIn(){
+  if(currentSize < 130){
+    currentSize += 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function zoomOut(){
+  if(currentSize > 80){
+    currentSize -= 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function resetZoom(){
+  currentSize = 100;
+  document.documentElement.style.fontSize = "100%";
+}
+
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll = function(){
+if(document.documentElement.scrollTop > 200){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+}
+
+topBtn.onclick = function(){
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+</script>
+</body>
+</html>

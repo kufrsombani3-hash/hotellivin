@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احجز الآن - Happy Dog Hong Kong</title>
+    <!-- ربط ملفات CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="logo.png" alt="شعار الموقع" class="logo-img">
+            </div>
+               <div class="zoom-controls">
+        <button onclick="zoomIn()">A+</button>
+        <button onclick="zoomOut()">A-</button>
+        <button onclick="resetZoom()">A</button>
+        </div>
+<button id="topBtn">⬆</button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">الرئيسية </a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                    <li><a href="Booking.html" class="active">احجز الان </a></li>
+                    <li><a href="gallrey.html">المعرض</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+    </header>
+
+    <main>
+        <!-- عنوان الصفحة -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">احجز الآن</h1>
+                <p class="page-subtitle">نموذج حجز بسيط وسريع لكلبك في هونغ كونغ</p>
+            </div>
+        </section>
+
+        <!-- قسم نموذج الحجز -->
+        <section class="booking-section">
+            <div class="container">
+                <div class="booking-container">
+                    <!-- صورة توضيحية -->
+                    <div class="booking-image">
+                        <img src="logo.png" alt="كلب سعيد" class="booking-img">
+                    </div>
+                    
+                    <!-- نموذج الحجز -->
+                    <div class="booking-form-container">
+                        <h2 class="form-title">معلومات الحجز</h2>
+                        
+                        <form id="bookingForm" class="booking-form">
+                            <!-- معلومات صاحب الكلب -->
+                            <div class="form-group">
+                                <label for="ownerName">الاسم الكامل</label>
+                                <input type="text" id="ownerName" name="ownerName" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">رقم الهاتف</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="+852 ...">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">البريد الإلكتروني</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <!-- معلومات الكلب -->
+                            <h3 class="form-subtitle">معلومات الكلب</h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="dogName">اسم الكلب</label>
+                                    <input type="text" id="dogName" name="dogName" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="dogAge">العمر</label>
+                                    <input type="text" id="dogAge" name="dogAge" placeholder="مثال: سنتين">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="dogBreed">السلالة</label>
+                                    <input type="text" id="dogBreed" name="dogBreed">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="dogWeight">الوزن (كغم)</label>
+                                    <input type="number" id="dogWeight" name="dogWeight" step="0.1">
+                                </div>
+                            </div>
+                            
+                            <!-- تفاصيل الحجز -->
+                            <h3 class="form-subtitle">تفاصيل الحجز</h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="package">الباقة</label>
+                                    <select id="package" name="package" required>
+                                        <option value="">اختر الباقة</option>
+                                        <option value="premium">الباقة المميزة - $250/يوم</option>
+                                        <option value="classic">الباقة الكلاسيكية - $180/يوم</option>
+                                        <option value="daily">باقة اليوم الواحد - $120/يوم</option>
+                                        <option value="custom">باقة مخصصة (سنتواصل معك)</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="service">الخدمة الإضافية</label>
+                                    <select id="service" name="service">
+                                        <option value="">لا شيء</option>
+                                        <option value="walking">تمشية إضافية</option>
+                                        <option value="grooming">حلاقة وتنظيم</option>
+                                        <option value="training">جلسات تدريب</option>
+                                        <option value="vet">استشارة بيطرية</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="checkin">تاريخ الوصول</label>
+                                    <input type="date" id="checkin" name="checkin" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="checkout">تاريخ المغادرة</label>
+                                    <input type="date" id="checkout" name="checkout" required>
+                                </div>
+                            </div>
+                            
+                            <!-- خدمة التوصيل -->
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="delivery" name="delivery">
+                                <label for="delivery">أحتاج خدمة التوصيل (من وإلى المنزل)</label>
+                            </div>
+                            
+                            <div id="deliveryFields" class="delivery-fields" style="display: none;">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="pickupAddress">عنوان الاستلام</label>
+                                        <input type="text" id="pickupAddress" name="pickupAddress" placeholder="المنطقة، الشارع...">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="dropoffAddress">عنوان التسليم</label>
+                                        <input type="text" id="dropoffAddress" name="dropoffAddress" placeholder="المنطقة، الشارع...">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- ملاحظات إضافية -->
+                            <div class="form-group">
+                                <label for="notes">ملاحظات إضافية</label>
+                                <textarea id="notes" name="notes" rows="4" placeholder="أي معلومات إضافية عن كلبك (حساسية، احتياجات خاصة، وغيرها)"></textarea>
+                            </div>
+                            
+                            <!-- أزرار النموذج -->
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary btn-large">إرسال الحجز</button>
+                                <button type="reset" class="btn btn-secondary">إعادة تعيين</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم معلومات التواصل -->
+        <section class="contact-info-section">
+            <div class="container">
+                <h2 class="section-title">أو تواصل معنا مباشرة</h2>
+                
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">📞</div>
+                        <h3>اتصل بنا</h3>
+                        <p>+852 2345 6789</p>
+                        <p>طوال أيام الأسبوع 24/7</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-card-icon">✉️</div>
+                        <h3>راسلنا</h3>
+                        <p>booking@happydoghk.com</p>
+                        <p>نرد خلال ٢٤ ساعة</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-card-icon">💬</div>
+                        <h3>واتساب</h3>
+                        <p>+852 9876 5432</p>
+                        <p>رد فوري</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // إظهار وإخفاء حقول التوصيل
+        document.getElementById('delivery').addEventListener('change', function() {
+            document.getElementById('deliveryFields').style.display = this.checked ? 'block' : 'none';
+        });
+        
+        // منع إرسال النموذج (للتجربة)
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('تم استلام طلب الحجز بنجاح! سنتواصل معك قريباً.');
+        });
+    </script>
+    <script>
+let currentSize = 100;
+
+function zoomIn(){
+  if(currentSize < 130){
+    currentSize += 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function zoomOut(){
+  if(currentSize > 80){
+    currentSize -= 10;
+    document.documentElement.style.fontSize = currentSize + "%";
+  }
+}
+
+function resetZoom(){
+  currentSize = 100;
+  document.documentElement.style.fontSize = "100%";
+}
+
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll = function(){
+if(document.documentElement.scrollTop > 200){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+}
+
+topBtn.onclick = function(){
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+
+</script>
+</body>
+</html>
